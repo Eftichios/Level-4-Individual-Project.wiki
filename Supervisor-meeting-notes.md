@@ -1,0 +1,27 @@
+Here I will include the takeaways from the meetings with my supervisor.
+
+02/10/2020:
+In the first meeting we talked about the ethical issues of ad targeting and whether people understand enough to be careful when browsing online. 
+* Research black light (A real time website privacy inspector)
+* Make this a learning game (players should understand ad targeting better after playing the game)
+* We will most likely perform an evaluation of the game
+* Research ad tracking, profiling and targeting
+* Research seamfull design
+* Read research papers send by supervisor
+
+09/10/2020:
+* Look at Facebook as the playing ground with possibly fresh accounts
+* Report and analyse any data gathered through the project
+* Try to identify users understanding using questionnaires or surveys (before the game and after)
+* Be transparent about the design and expectations
+* Explore technical feasibility (priority)
+
+16/10/2020:
+* Web scraping or network request intercepting
+* No use of sensitive data (not relevant if using fresh Facebook accounts)
+* Best for players to be on common ground (fresh accounts, location?, etc)
+* Create two low detailed designs for evaluation
+* Show these designs to experienced people along with a survey to decide design strategy
+
+
+
