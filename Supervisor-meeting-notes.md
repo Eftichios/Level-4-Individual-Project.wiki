@@ -28,6 +28,7 @@ In the first meeting we talked about the ethical issues of ad targeting and whet
 * Go through aspects of the game manually to see what happens
 * Read about Facebook fake account detection
 * Read about web proxies
+* Evaluate survey results (if available)
 
 
 
