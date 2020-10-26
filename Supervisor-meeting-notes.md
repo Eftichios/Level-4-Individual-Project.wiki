@@ -23,5 +23,11 @@ In the first meeting we talked about the ethical issues of ad targeting and whet
 * Create two low detailed designs for evaluation
 * Show these designs to experienced people along with a survey to decide design strategy
 
+23/10/2020:
+* Look at the categories section on Facebook for a fresh account
+* Go through aspects of the game manually to see what happens
+* Read about Facebook fake account detection
+* Read about web proxies
+
 
 
