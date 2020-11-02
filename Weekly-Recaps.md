@@ -46,3 +46,16 @@
 * Advert categorisation. The only data we have for an ad is the picture and some ad slogan.
 * Accessing the DOM of all websites the user visits (or Facebook pages).
 * Consistently and efficiently locate all ads on any given Facebook page (is this testable?)
+
+## Week 5
+
+### What I have done:
+* Evaluated survey results
+* Created fresh Facebook account and explored how ad interests progress (no success)
+* Looked at Facebook fake account detection
+* Tried to set up a web proxy to reserve html content received through a headless browser
+
+### Challenges identified:
+* Participants in the survey stated that the would not play the game if there was no automatic detection of ads.
+* The fresh Facebook account does not get any sponsored content (ads) and the ad interest categories are empty.
+* Re-serving Facebook through the web server breaks links and authentication.
