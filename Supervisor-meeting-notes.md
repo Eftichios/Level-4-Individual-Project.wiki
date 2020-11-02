@@ -30,5 +30,11 @@ In the first meeting we talked about the ethical issues of ad targeting and whet
 * Read about web proxies
 * Evaluate survey results (if available)
 
+30/10/2020:
+* Keep looking at Facebook ad categories with a fresh account
+* Explore automation for creating Facebook accounts
+* Look at ad trackers as an alternative approach
+* Start development
+
 
 
