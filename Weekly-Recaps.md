@@ -59,3 +59,18 @@
 * Participants in the survey stated that the would not play the game if there was no automatic detection of ads.
 * The fresh Facebook account does not get any sponsored content (ads) and the ad interest categories are empty.
 * Re-serving Facebook through the web server breaks links and authentication.
+
+## Week 6
+
+### What I have done:
+* Created User Stories
+* Created backlog with issues related to development
+* Tried to create fresh Facebook accounts
+* Came up with a plan for an alternative approach (in case all else fails)
+* Started Development (basic code structure, react component diagram)
+* Looked at chrome extensions
+
+### Challenges identified:
+* The fresh Facebook accounts were disabled instantly. Probably due to violating some of Facebook's Community Standards.
+* The idea is to use a chrome extension to monitor web traffic. Is this acceptable? Will we be able to release it so that users can install it?
+* More issues will be added to the backlog as the project progresses.
