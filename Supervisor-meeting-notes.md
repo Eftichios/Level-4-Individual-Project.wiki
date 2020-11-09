@@ -36,5 +36,11 @@ In the first meeting we talked about the ethical issues of ad targeting and whet
 * Look at ad trackers as an alternative approach
 * Start development
 
+06/11/2020:
+* Look at what is currently happening in targeted advertising (current developments, research, issues, etc.)
+* Try to retrieve ad tracker data from web pages to see their format
+* Continue development
+* Think about gameplay involving ad trackers instead of adverts
+
 
 
