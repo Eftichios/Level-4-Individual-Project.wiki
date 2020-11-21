@@ -1,6 +1,6 @@
 Here I will include the takeaways from the meetings with my supervisor.
 
-02/10/2020:
+02/10/2020: \
 In the first meeting we talked about the ethical issues of ad targeting and whether people understand enough to be careful when browsing online. 
 * Research black light (A real time website privacy inspector)
 * Make this a learning game (players should understand ad targeting better after playing the game)
@@ -41,6 +41,19 @@ In the first meeting we talked about the ethical issues of ad targeting and whet
 * Try to retrieve ad tracker data from web pages to see their format
 * Continue development
 * Think about gameplay involving ad trackers instead of adverts
+
+13/11/2020:
+* Create prototype game-play designs
+* Create a survey to evaluate the designs in order to refine and improve them
+* Ideas include:
+    * Simple racing game using ad trackers
+    * Some sort of collection of ad tracking organisations
+
+20/11/2020:
+* Refine some of the prototype designs
+* Look at widely used game surveys
+* Evaluate the surveys
+* Continue development
 
 
 
