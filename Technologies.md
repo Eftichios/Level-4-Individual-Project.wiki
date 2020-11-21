@@ -5,5 +5,6 @@ Here I will include the technologies I plan on using to implement the web app:
 4. [Socket.io](https://socket.io/) - To enable real time communication between the players (chat and game state exchange: client -> server -> all clients).
 5. [Puppeteer](https://developers.google.com/web/tools/puppeteer) - To provide high level control over the browser.
 6. [Clockify](https://clockify.me/) - To keep track of time spent on different issues.
+7. [Chrome Extension](https://developer.chrome.com/extensions) - To intercept network requests of the players
 
 Any of these technologies are subject to change as the project progresses since technological feasibility is not 100% understood yet.
