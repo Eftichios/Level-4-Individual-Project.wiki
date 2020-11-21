@@ -74,3 +74,31 @@
 * The fresh Facebook accounts were disabled instantly. Probably due to violating some of Facebook's Community Standards.
 * The idea is to use a chrome extension to monitor web traffic. Is this acceptable? Will we be able to release it so that users can install it?
 * More issues will be added to the backlog as the project progresses.
+
+## Week 7
+
+### What I have done:
+* Looked at HAR files
+* Front-end development for lobby and dashboard
+* Build a chrome extension that can count ads
+* Set up a REST API for communication between server and extension
+
+### Challenges identified:
+* Chrome extension makes chrome slow, probably due to the fact that we intercept all requests and try to match the urls in a huge list.
+* Chrome extension approach means that players will be limited to using chrome.
+* Identifying the location that a request was made to proves difficult.
+
+## Week 8
+
+### What I have done:
+* Tried to get advert images out of network requests
+* Game-play prototype designs for three different game modes
+* Created survey for evaluating the game-play prototypes
+
+### Challenges identified:
+* Images pulled out of network requests are not always adverts. Sometimes they are logos or pixels (1x1 images intended to track users). Therefore we need a way to ensure that we only get advert images and nothing else.
+* Same challenges with classifying an image. The idea is to categorise the images into different industries (e.g technology, education, beauty, etc.). We can try to train a model to do this.
+* Even though we can identify a "tracking request", in some cases we have no additional information about the organisation that made the request.
+* We need a way to dynamically create game components out of the information we have about the organisations.
+
+
