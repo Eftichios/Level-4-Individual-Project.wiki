@@ -40,7 +40,7 @@ In the first meeting we talked about the ethical issues of ad targeting and whet
 * Look at what is currently happening in targeted advertising (current developments, research, issues, etc.)
 * Try to retrieve ad tracker data from web pages to see their format
 * Continue development
-* Think about gameplay involving ad trackers instead of adverts
+* Think about game-play involving ad trackers instead of adverts
 
 13/11/2020:
 * Create prototype game-play designs
@@ -55,5 +55,10 @@ In the first meeting we talked about the ethical issues of ad targeting and whet
 * Evaluate the surveys
 * Continue development
 
+27/11/2020:
+* Select one of the game modes to implement 
+* Start implementing game mode
+* Continue Development
 
-
+04/12/2020:
+* No meeting this week
