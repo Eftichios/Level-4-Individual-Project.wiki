@@ -101,4 +101,47 @@
 * Even though we can identify a "tracking request", in some cases we have no additional information about the organisation that made the request.
 * We need a way to dynamically create game components out of the information we have about the organisations.
 
+## Week 8
+
+### What I have done:
+* Tried to get advert images out of network requests
+* Game-play prototype designs for three different game modes
+* Created survey for evaluating the game-play prototypes
+
+### Challenges identified:
+* Images pulled out of network requests are not always adverts. Sometimes they are logos or pixels (1x1 images intended to track users). Therefore we need a way to ensure that we only get advert images and nothing else.
+* Same challenges with classifying an image. The idea is to categorise the images into different industries (e.g technology, education, beauty, etc.). We can try to train a model to do this.
+* Even though we can identify a "tracking request", in some cases we have no additional information about the organisation that made the request.
+* We need a way to dynamically create game components out of the information we have about the organisations.
+
+## Week 9
+
+### What I have done:
+* Refined game designs and survey
+* Evaluated survey
+* Designed ER diagram
+* Looked for URL classification APIs
+
+### Challenges identified:
+* From the survey responses it seems like the game-play is not engaging enough to keep players in our game. There is not much that can be done about this, we use what we have.
+* URL classification APIs are not free and they are quite expensive, we might need to think of different ways to classify adverts.
+
+## Week 10
+
+### What I have done:
+* Break from project to finish deadlines
+* Wrote sql commands for creating database and tables
+
+## Week 11
+
+### What I have done:
+* Authorisation and authentication
+* Database creation and populating tables with dummy data
+* Front-end development
+* Rough game-play for a single user for the Race game mode
+
+### Challenges identified:
+* Chrome extension makes loading of pages slow due to the way it identifies third party tracking requests. Need to find another way to identify ad trackers, possibly by using a look up table
+* Notifying the web app that the game has finished is proving to be a bit challenging. It can be done using websockets.
+
 
