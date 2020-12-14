@@ -62,3 +62,11 @@ In the first meeting we talked about the ethical issues of ad targeting and whet
 
 04/12/2020:
 * No meeting this week
+
+11/12/2020"
+* Report:
+    - Short paragraph with aim of the project
+    - What has been done so far
+    - What is the plan for the remaining weeks
+* Start writing the dissertation
+* Continue Development
