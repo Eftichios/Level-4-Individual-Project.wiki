@@ -1,3 +1,4 @@
+# Semester 1
 ## Week 1
 
 ### What I have done:
@@ -143,5 +144,66 @@
 ### Challenges identified:
 * Chrome extension makes loading of pages slow due to the way it identifies third party tracking requests. Need to find another way to identify ad trackers, possibly by using a look up table
 * Notifying the web app that the game has finished is proving to be a bit challenging. It can be done using websockets.
+
+## Week 12
+
+### What I have done:
+* Optimised the speed at which the extension identifies ad trackers 
+* Implemented controllers and REST API routes for all database tables
+* Improved user interface for summary and lobby
+* Implemented a lobby system
+* Three way real time communication between client, server and extension
+* Put sockets into room when players join a lobby
+* Implemented a simple version of multi-player gameplay for the Race game mode
+* Added leaderboard functionality
+* Added game history functionality
+* Status report
+
+### Challenges identified:
+* Setting up the web app and extension would require detailed instructions and patience from the users.
+
+# Semester 2
+
+## Week 13
+
+### What I have done:
+* Cleaned up code and added comments
+* Added various functionality such as user metrics and password validation
+* Created a chat system inside the lobby and summary
+* Explored ways to categorise ads
+* Various bug fixes
+
+### Challenges identified:
+* The app must be deployed before we can fully test its functionality (due to the multiplayer nature of the game)
+
+## Week 14
+
+### What I have done:
+* Various bug fixes, improvements and additions to the app
+* Race game mode now counts unique trackers instead of total trackers 
+* Added logging to most user actions and all REST API routes
+* Added ready functionality in the lobby along with lobby status message
+* Players are now moved to summary when game is over
+* Implemented a trackers list which shows found trackers
+* Set up the category game mode (not fully working yet)
+
+### Challenges identified:
+* There are some explicit urls of trackers (adult content) that might need filtering
+
+## Week 15
+
+### What I have done:
+* Refined tracker list to first display trackers we have additional info on
+* Build an achievements system
+* Deployed the web app
+* Had the first trial with two other players
+* Added information sections throughout the page
+
+### Challenges identified:
+* The number of trackers we have additional info for is really small
+* A bug in the web app caused gameplay to break on the deployed app (was not able to reproduce accurately)
+
+
+
 
 
