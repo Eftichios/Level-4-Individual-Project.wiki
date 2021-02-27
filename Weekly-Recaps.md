@@ -203,6 +203,43 @@
 * The number of trackers we have additional info for is really small
 * A bug in the web app caused gameplay to break on the deployed app (was not able to reproduce accurately)
 
+## Week 16
+
+### What I have done:
+* Set up the category game mode 
+* Had some people try out the game
+* Bug fixes in registration and database population
+* Leaderboard search functionality
+* Category mode game history and achievements
+* Logging now stores entries in database tables instead of files
+
+### Challenges identified:
+* Category mode should show the user more feedback during gameplay
+* Logger does not store the response body as it contains too much noise
+
+## Week 17
+
+### What I have done:
+* Configured unit testing with mocha instead of jest
+* Cleaned up packages and fixed errors when installing modules
+* Added more unit tests
+* Refactored extension websockets to handle errors better
+
+### Challenges identified:
+* Category mode should show the user more feedback during gameplay
+* Logger does not store the response body as it contains too much noise
+
+## Week 18
+
+### What I have done:
+* Added more unit tests
+* Bug fixes and refinements
+* Players can now update their profile pictures (select differently coloured robots)
+* Improved the chat in the lobby 
+
+### Challenges identified:
+* Unable to test some parts of the app as it is impossible to mock player's from different browsers playing the game
+
 
 
 
