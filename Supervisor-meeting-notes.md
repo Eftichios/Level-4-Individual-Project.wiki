@@ -63,10 +63,54 @@ In the first meeting we talked about the ethical issues of ad targeting and whet
 04/12/2020:
 * No meeting this week
 
-11/12/2020"
+11/12/2020:
 * Report:
     - Short paragraph with aim of the project
     - What has been done so far
     - What is the plan for the remaining weeks
 * Start writing the dissertation
 * Continue Development
+
+18/12/2020:
+* Use logging wherever possible to capture user's behaviour
+* Use iterations for the evaluation
+* Add unit tests
+
+13/01/2021:
+* Bug fixes and improvements
+* Consider giving weight to the points a player gets while playing the game (depending on resource found)
+* Add missing functionality to the web app
+
+20/01/2021:
+* Achievement system
+* Update player metrics after a game
+* Polish parts of the web app
+
+27/01/2021:
+* Have people try out the game
+* Identify and fix potential problems
+* Add information to the web app to give some context to users
+
+03/02/2021:
+* Try to minimise errors during gameplay
+* Refine the category game mode to include more feedback
+* Add remaining functionality to the web app
+
+10/02/2021:
+* Continue working on polishing the app
+* Prepare for user evaluations
+
+17/02/2021:
+* No meeting this week
+
+24/02/2021:
+* Tally saves the internet, write some info in the background section
+* Refine the survey and have the first round of experiments
+* Monitor the experiments to ensure everything goes smoothly
+
+
+
+
+
+
+
