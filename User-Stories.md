@@ -19,10 +19,8 @@ For this project, we only have one user group, the players.
 ### Lobby:
 * As a player, I want to join a lobby before the game, so that I can prepare for the game.
 * As a player, I want to be able to chat with others before the game, so that I can socialise.
-* As a player, I want to be able to vote on categories, so that I can have a more preferable game. (!)
 * As a player, I want to be able to indicate when I am ready, so that the game does not start without me.
 * As a player, I want to be able to leave the lobby, in case something comes up.
-* As a player, I want to view the ad category voted before the game starts, so that I can come up with strategies. (!)
 * As a player, I want to view the number of ad trackers I have to find, so that I am aware of the winning condition.
 * As a player, I want to be able to see a helpful status message in the lobby, so that I know when I can start the game.
 
