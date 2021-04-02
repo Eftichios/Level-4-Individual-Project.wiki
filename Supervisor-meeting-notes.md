@@ -1,5 +1,7 @@
 Here I will include the takeaways from the meetings with my supervisor.
 
+## Semester 2
+
 02/10/2020: \
 In the first meeting we talked about the ethical issues of ad targeting and whether people understand enough to be careful when browsing online. 
 * Research black light (A real time website privacy inspector)
@@ -76,6 +78,10 @@ In the first meeting we talked about the ethical issues of ad targeting and whet
 * Use iterations for the evaluation
 * Add unit tests
 
+-------------------------------------------------------------------
+
+## Semester 2
+
 13/01/2021:
 * Bug fixes and improvements
 * Consider giving weight to the points a player gets while playing the game (depending on resource found)
@@ -108,9 +114,21 @@ In the first meeting we talked about the ethical issues of ad targeting and whet
 * Refine the survey and have the first round of experiments
 * Monitor the experiments to ensure everything goes smoothly
 
+03/03/2021:
+* Continue with experiments
+* Make any changes necessary after first round of experiments
 
+10/03/2021:
+* Evaluate survey responses
+* Evaluate player strategies and behaviour
+* Work on finishing a first draft of the dissertation
 
+17/03/2021:
+* No meeting this week, first draft was sent to supervisor for feedback
 
+24/03/2021:
+* No meeting this week, first draft was sent to supervisor for feedback
 
-
-
+01/04/2021:
+* Final meeting
+* Discussed the progression of the project and the final things left to do
