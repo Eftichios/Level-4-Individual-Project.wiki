@@ -13,7 +13,4 @@ In the diagram we have the following notations:
 * Arrows with an open head means that the children components are part of the parent component (i.e the parent component is made up of those children components).
 
 **Diagram:**
-![React component diagram](https://user-images.githubusercontent.com/25393883/98035121-ec232100-1e0f-11eb-94ce-6242d32b25dd.jpg)
-
-Component Attributes:
-*To be completed parallel with the creation of the components*
+![react_comp_diagram](https://user-images.githubusercontent.com/25393883/113432367-2ac80200-93d5-11eb-8853-91434840ec87.png)
