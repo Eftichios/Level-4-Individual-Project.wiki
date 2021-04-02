@@ -240,7 +240,54 @@
 ### Challenges identified:
 * Unable to test some parts of the app as it is impossible to mock player's from different browsers playing the game
 
+## Week 19
 
+### What I have done:
+* Added more unit tests
+* Added report bug functionality
+* Added category mode page history in summary
+* Improvements and refinements to the app
+* Worked on evaluation survey
 
+### Challenges identified:
+* The experiment will most likely take a long amount of time
 
+## Week 20
 
+### What I have done:
+* Improvements to the summary UI and more detail to information sections.
+* Dissertation writing
+* Upgraded database to be able to store more entries
+
+## Week 21
+
+### What I have done:
+* Created an evaluation notebook where we will evaluate survey responses
+* Created a few diagrams for the dissertation
+* Dissertation writing
+
+### Challenges identified:
+* Very small number of responses
+
+## Week 22
+
+### What I have done:
+* Created even more diagrams for the dissertation
+* Dissertation writing
+* Evaluated and analysed survey responses
+
+## Week 23
+
+### What I have done:
+* Evaluated gameplay and player strategies
+* Dissertation writing
+* Code organisation and documentation
+
+## Week 24
+
+### What I have done:
+* Final refinements to dissertation
+* Code organisation and documentation
+* Clean up GitHub wiki and readmes
+* Presentation video
+* Submitted project
