@@ -1,6 +1,6 @@
 Here I will include the takeaways from the meetings with my supervisor.
 
-## Semester 2
+## Semester 1
 
 02/10/2020: \
 In the first meeting we talked about the ethical issues of ad targeting and whether people understand enough to be careful when browsing online. 
